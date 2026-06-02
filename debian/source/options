@@ -1,0 +1,2 @@
+# The upstream repository sometimes checks in files with windows line endings, which get auto-converted by gbp
+extend-diff-ignore = "(^|/)(sdk/.*|\.vscode/.*|tools/azure-sdk-tools/dev_requirements.txt|\.config/.*)$"
