@@ -1,0 +1,10 @@
+{
+  "apiVersion": "2025-08-01-preview",
+  "apiVersions": {
+    "Microsoft.Cache": "2025-08-01-preview"
+  },
+  "commit": "9912461f6b25b49d4a178674166dbf0b92ddf8ca",
+  "repository_url": "https://github.com/Azure/azure-rest-api-specs",
+  "typespec_src": "specification/redisenterprise/resource-manager/Microsoft.Cache/RedisEnterprise",
+  "emitterVersion": "0.61.1"
+}

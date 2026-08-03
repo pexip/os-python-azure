@@ -1,0 +1,10 @@
+{
+  "apiVersion": "2025-08-01",
+  "apiVersions": {
+    "Microsoft.Storage": "2025-08-01"
+  },
+  "commit": "b373ded4a6c77a9f541ca8f020fd2072db632751",
+  "repository_url": "https://github.com/Azure/azure-rest-api-specs",
+  "typespec_src": "specification/storage/Storage.Management",
+  "emitterVersion": "0.61.3"
+}
