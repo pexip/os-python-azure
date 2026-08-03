@@ -1,6 +1,7 @@
 Source: python-azure
-Maintainer: Debian Python Team <team+python@tracker.debian.org>
-Uploaders: Nicolas Dandrimont <olasd@debian.org>,
+Maintainer: Pexip AS <packaging@pexip.com>
+XSBC-Pexip-Original-Maintainer: Debian Python Team <team+python@tracker.debian.org>
+XSBC-Pexip-Original-Uploaders: Nicolas Dandrimont <olasd@debian.org>,
            Luca Boccassi <bluca@debian.org>,
 Section: python
 Priority: optional
@@ -38,6 +39,7 @@ Rules-Requires-Root: no
 Vcs-Browser: https://salsa.debian.org/python-team/packages/python-azure
 Vcs-Git: https://salsa.debian.org/python-team/packages/python-azure.git
 Homepage: https://github.com/Azure/azure-sdk-for-python
+XS-Pexip-Upstream: http://deb.debian.org/debian/ forky
 
 Package: python3-azure
 Architecture: all

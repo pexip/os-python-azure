@@ -1,3 +1,9 @@
+python-azure (20260602+git-1+deb13u0+pexip25u1) pexip-trixie; urgency=medium
+
+  * Prepare Pexip packaging
+
+ -- Mark Hymers <mark.hymers@pexip.com>  Mon, 03 Aug 2026 15:59:55 +0100
+
 python-azure (20260602+git-1) unstable; urgency=medium
 
   * New upstream version 20260602+git
